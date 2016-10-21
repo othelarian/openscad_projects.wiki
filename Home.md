@@ -4,3 +4,8 @@ This wiki will list all the functionailties, my roadmap, and some special cases 
 
 # Table of contents
 
+* [Roadmap](https://github.com/othelarian/openscad_projects/wiki/Roadmap)
+* Usage of ion_manager.py (coming soon)
+* ion_addon for Blender (coming soon)
+* utils.jscad functions (coming soon)
+
